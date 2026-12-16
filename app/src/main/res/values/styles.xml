@@ -1,0 +1,24 @@
+<resources>
+    <style name="Teduh" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/dasar</item>
+        <item name="android:colorAccent">@color/utama</item>
+        <item name="android:colorPrimary">@color/utama</item>
+        <item name="android:textColorPrimary">@color/teks</item>
+        <item name="android:textColorSecondary">@color/redup</item>
+        <item name="android:statusBarColor">@color/dasar</item>
+        <item name="android:navigationBarColor">@color/kertas</item>
+        <item name="android:windowLightStatusBar">@bool/terang</item>
+        <item name="android:windowLightNavigationBar" xmlns:tools="http://schemas.android.com/tools" tools:targetApi="27">@bool/terang</item>
+        <item name="android:colorControlHighlight">#246E9CD6</item>
+        <item name="android:alertDialogTheme">@style/Dialog</item>
+    </style>
+    <style name="Dialog" parent="android:Theme.Material.Light.Dialog.Alert">
+        <item name="android:colorAccent">@color/utama</item>
+        <item name="android:textColorPrimary">@color/teks</item>
+        <item name="android:textColorSecondary">@color/redup</item>
+        <item name="android:windowBackground">@drawable/dialog</item>
+        <item name="android:colorControlNormal">@color/cincin</item>
+        <item name="android:textColorAlertDialogListItem">@color/teks</item>
+    </style>
+    <dimen name="sudut_widget">24dp</dimen>
+</resources>

@@ -1,0 +1,39 @@
+plugins { id 'com.android.application' }
+
+def kunci = new Properties()
+def berkasKunci = rootProject.file('kunci.properties')
+if (berkasKunci.exists()) berkasKunci.withInputStream { kunci.load(it) }
+
+android {
+    namespace 'id.teduh.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'id.teduh.app'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+        resourceConfigurations += ['en']
+    }
+    buildFeatures { buildConfig true }
+    signingConfigs {
+        rilis {
+            if (berkasKunci.exists()) {
+                storeFile rootProject.file(kunci['storeFile'])
+                storePassword kunci['storePassword']
+                keyAlias kunci['keyAlias']
+                keyPassword kunci['keyPassword']
+            }
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt')
+            signingConfig berkasKunci.exists() ? signingConfigs.rilis : signingConfigs.debug
+        }
+    }
+    compileOptions { sourceCompatibility 17; targetCompatibility 17 }
+    lint { checkReleaseBuilds false }
+}

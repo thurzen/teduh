@@ -1,0 +1,517 @@
+Kab. Aceh Barat	Aceh	4.167	96.128	7	0
+Kab. Aceh Barat Daya	Aceh	3.733	96.836	7	0
+Kab. Aceh Besar	Aceh	5.299	95.605	7	0
+Kab. Aceh Jaya	Aceh	4.639	95.583	7	0
+Kab. Aceh Selatan	Aceh	3.26	97.184	7	0
+Kab. Aceh Singkil	Aceh	2.28	97.793	7	0
+Kab. Aceh Tamiang	Aceh	4.262	98.062	7	0
+Kab. Aceh Tengah	Aceh	4.625	96.845	7	1
+Kab. Aceh Tenggara	Aceh	3.498	97.813	7	0
+Kab. Aceh Timur	Aceh	4.948	97.775	7	0
+Kab. Aceh Utara	Aceh	5.044	97.325	7	0
+Kab. Administrasi Kepulauan Seribu	DKI Jakarta	-5.748	106.615	7	0
+Kab. Agam	Sumatera Barat	-0.315	100.032	7	0
+Kab. Alor	Nusa Tenggara Timur	-8.224	124.516	8	0
+Kota Ambon	Maluku	-3.692	128.18	9	0
+Kab. Asahan	Sumatera Utara	2.976	99.632	7	0
+Kab. Asmat	Papua	-5.534	138.101	9	0
+Kab. Badung	Bali	-8.603	115.181	8	0
+Kab. Balangan	Kalimantan Selatan	-2.351	115.471	8	0
+Kota Balikpapan	Kalimantan Timur	-1.272	116.831	8	0
+Kota Banda Aceh	Aceh	5.556	95.319	7	0
+Kota Bandar Lampung	Lampung	-5.432	105.261	7	0
+Kab. Bandung	Jawa Barat	-7.018	107.531	7	1
+Kota Bandung	Jawa Barat	-6.92	107.609	7	1
+Kab. Bandung Barat	Jawa Barat	-6.859	107.523	7	1
+Kab. Banggai	Sulawesi Tengah	-0.949	122.793	8	0
+Kab. Banggai Kepulauan	Sulawesi Tengah	-1.308	123.295	8	0
+Kab. Banggai Laut	Sulawesi Tengah	-1.592	123.505	8	0
+Kab. Bangka	Kepulauan Bangka Belitung	-1.876	106.108	7	0
+Kab. Bangka Barat	Kepulauan Bangka Belitung	-2.05	105.183	7	0
+Kab. Bangka Selatan	Kepulauan Bangka Belitung	-3.017	106.512	7	0
+Kab. Bangka Tengah	Kepulauan Bangka Belitung	-2.483	106.412	7	0
+Kab. Bangkalan	Jawa Timur	-7.022	112.752	7	0
+Kab. Bangli	Bali	-8.451	115.357	8	0
+Kab. Banjar	Kalimantan Selatan	-3.384	114.843	8	0
+Kota Banjar	Jawa Barat	-7.368	108.542	7	0
+Kota Banjarbaru	Kalimantan Selatan	-3.459	114.826	8	0
+Kota Banjarmasin	Kalimantan Selatan	-3.32	114.595	8	0
+Kab. Banjarnegara	Jawa Tengah	-7.396	109.697	7	0
+Kab. Bantaeng	Sulawesi Selatan	-5.542	119.947	8	0
+Kab. Bantul	D.I. Yogyakarta	-7.879	110.332	7	0
+Kab. Banyuasin	Sumatera Selatan	-2.907	104.41	7	0
+Kab. Banyumas	Jawa Tengah	-7.421	109.234	7	0
+Kab. Banyuwangi	Jawa Timur	-8.207	114.376	7	0
+Kab. Barito Kuala	Kalimantan Selatan	-2.983	114.78	8	0
+Kab. Barito Selatan	Kalimantan Tengah	-1.721	114.848	7	0
+Kab. Barito Timur	Kalimantan Tengah	-2.115	115.174	7	0
+Kab. Barito Utara	Kalimantan Tengah	-0.964	114.895	7	0
+Kab. Barru	Sulawesi Selatan	-4.409	119.623	8	0
+Kota Batam	Kepulauan Riau	1.123	104.057	7	0
+Kab. Batang	Jawa Tengah	-6.909	109.733	7	0
+Kab. Batanghari	Jambi	-1.715	103.257	7	0
+Kota Batu	Jawa Timur	-7.864	112.529	7	1
+Kab. Batu Bara	Sumatera Utara	3.165	99.42	7	0
+Kota Bau-Bau	Sulawesi Tenggara	-5.454	122.608	8	0
+Kab. Bekasi	Jawa Barat	-6.367	107.174	7	0
+Kota Bekasi	Jawa Barat	-6.242	107.002	7	0
+Kab. Belitung	Kepulauan Bangka Belitung	-2.743	107.64	7	0
+Kab. Belitung Timur	Kepulauan Bangka Belitung	-2.85	108.296	7	0
+Kab. Belu	Nusa Tenggara Timur	-9.098	124.897	8	0
+Kab. Bener Meriah	Aceh	4.721	96.873	7	1
+Kab. Bengkalis	Riau	1.475	102.108	7	0
+Kab. Bengkayang	Kalimantan Barat	0.832	109.486	7	0
+Kota Bengkulu	Bengkulu	-3.797	102.259	7	0
+Kab. Bengkulu Selatan	Bengkulu	-4.459	102.909	7	0
+Kab. Bengkulu Tengah	Bengkulu	-3.75	102.427	7	0
+Kab. Bengkulu Utara	Bengkulu	-3.44	102.2	7	0
+Kab. Berau	Kalimantan Timur	2.157	117.506	8	0
+Kab. Biak Numfor	Papua	-1.186	136.091	9	0
+Kab. Bima	Nusa Tenggara Barat	-8.504	118.623	8	0
+Kota Bima	Nusa Tenggara Barat	-8.459	118.732	8	0
+Kota Binjai	Sumatera Utara	3.606	98.5	7	0
+Kab. Bintan	Kepulauan Riau	1.087	104.505	7	0
+Kab. Bireuen	Aceh	5.194	96.705	7	0
+Kota Bitung	Sulawesi Utara	1.438	125.131	8	0
+Kab. Blitar	Jawa Timur	-8.128	112.222	7	0
+Kota Blitar	Jawa Timur	-8.095	112.168	7	0
+Kab. Blora	Jawa Tengah	-6.977	111.413	7	0
+Kab. Boalemo	Gorontalo	0.534	122.345	8	0
+Kab. Bogor	Jawa Barat	-6.477	106.825	7	0
+Kota Bogor	Jawa Barat	-6.606	106.775	7	1
+Kab. Bojonegoro	Jawa Timur	-7.151	111.884	7	0
+Kab. Bolaang Mongondow	Sulawesi Utara	0.87	124.014	8	0
+Kab. Bolaang Mongondow Selatan	Sulawesi Utara	0.375	123.984	8	0
+Kab. Bolaang Mongondow Timur	Sulawesi Utara	0.764	124.616	8	0
+Kab. Bolaang Mongondow Utara	Sulawesi Utara	0.905	123.268	8	0
+Kab. Bombana	Sulawesi Tenggara	-4.743	122.011	8	0
+Kab. Bondowoso	Jawa Timur	-7.91	113.825	7	0
+Kab. Bone	Sulawesi Selatan	-4.528	120.333	8	0
+Kab. Bone Bolango	Gorontalo	0.549	123.142	8	0
+Kota Bontang	Kalimantan Timur	0.118	117.49	8	0
+Kab. Boven Digoel	Papua	-6.098	140.299	9	0
+Kab. Boyolali	Jawa Tengah	-7.532	110.6	7	0
+Kab. Brebes	Jawa Tengah	-6.87	109.039	7	0
+Kota Bukittinggi	Sumatera Barat	-0.302	100.374	7	1
+Kab. Buleleng	Bali	-8.106	115.091	8	0
+Kab. Bulukumba	Sulawesi Selatan	-5.552	120.196	8	0
+Kab. Bulungan	Kalimantan Utara	2.842	117.367	8	0
+Kab. Bungo	Jambi	-1.489	102.119	7	0
+Kab. Buol	Sulawesi Tengah	1.163	121.443	8	0
+Kab. Buru	Maluku	-3.26	127.102	9	0
+Kab. Buru Selatan	Maluku	-3.79	126.844	9	0
+Kab. Buton	Sulawesi Tenggara	-5.501	122.847	8	0
+Kab. Buton Selatan	Sulawesi Tenggara	-5.594	122.598	8	0
+Kab. Buton Tengah	Sulawesi Tenggara	-5.292	122.501	8	0
+Kab. Buton Utara	Sulawesi Tenggara	-4.779	123.184	8	0
+Kab. Ciamis	Jawa Barat	-7.312	108.353	7	0
+Kab. Cianjur	Jawa Barat	-6.822	107.142	7	0
+Kab. Cilacap	Jawa Tengah	-7.729	109.011	7	0
+Kota Cilegon	Banten	-6.011	106.052	7	0
+Kota Cimahi	Jawa Barat	-6.874	107.545	7	1
+Kab. Cirebon	Jawa Barat	-6.768	108.48	7	0
+Kota Cirebon	Jawa Barat	-6.704	108.561	7	0
+Kab. Dairi	Sumatera Utara	2.75	98.316	7	1
+Kab. Deiyai	Papua	-4.043	136.283	9	1
+Kab. Deli Serdang	Sumatera Utara	3.562	98.883	7	0
+Kab. Demak	Jawa Tengah	-6.892	110.64	7	0
+Kota Denpasar	Bali	-8.655	115.217	8	0
+Kota Depok	Jawa Barat	-6.385	106.775	7	0
+Kab. Dharmasraya	Sumatera Barat	-0.954	101.503	7	0
+Kab. Dogiyai	Papua	-4.039	136.03	9	1
+Kab. Dompu	Nusa Tenggara Barat	-8.537	118.461	8	0
+Kab. Donggala	Sulawesi Tengah	-0.663	119.744	8	0
+Kota Dumai	Riau	1.584	101.389	7	0
+Kab. Empat Lawang	Sumatera Selatan	-3.593	103.941	7	0
+Kab. Ende	Nusa Tenggara Timur	-8.843	121.66	8	0
+Kab. Enrekang	Sulawesi Selatan	-3.557	119.775	8	0
+Kab. Fakfak	Papua Barat	-2.933	132.297	9	0
+Kab. Flores Timur	Nusa Tenggara Timur	-8.346	122.984	8	0
+Kab. Garut	Jawa Barat	-7.223	107.904	7	1
+Kab. Gayo Lues	Aceh	3.998	97.343	7	1
+Kab. Gianyar	Bali	-8.539	115.327	8	0
+Kab. Gorontalo	Gorontalo	0.622	122.983	8	0
+Kota Gorontalo	Gorontalo	0.541	123.062	8	0
+Kab. Gorontalo Utara	Gorontalo	0.84	122.919	8	0
+Kab. Gowa	Sulawesi Selatan	-5.202	119.452	8	0
+Kab. Gresik	Jawa Timur	-7.165	112.62	7	0
+Kab. Grobogan	Jawa Tengah	-7.085	110.918	7	0
+Kab. Gunung Mas	Kalimantan Tengah	-1.103	113.871	7	0
+Kab. Gunungkidul	D.I. Yogyakarta	-7.957	110.603	7	0
+Kota Gunungsitoli	Sumatera Utara	1.29	97.614	7	0
+Kab. Halmahera Barat	Maluku Utara	1.071	127.47	9	0
+Kab. Halmahera Selatan	Maluku Utara	-0.626	127.48	9	0
+Kab. Halmahera Tengah	Maluku Utara	0.34	127.88	9	0
+Kab. Halmahera Timur	Maluku Utara	0.692	128.297	9	0
+Kab. Halmahera Utara	Maluku Utara	1.727	128.012	9	0
+Kab. Hulu Sungai Selatan	Kalimantan Selatan	-2.79	115.271	8	0
+Kab. Hulu Sungai Tengah	Kalimantan Selatan	-2.583	115.386	8	0
+Kab. Hulu Sungai Utara	Kalimantan Selatan	-2.415	115.257	8	0
+Kab. Humbang Hasundutan	Sumatera Utara	2.265	98.75	7	1
+Kab. Indragiri Hilir	Riau	-0.335	103.159	7	0
+Kab. Indragiri Hulu	Riau	-0.389	102.443	7	0
+Kab. Indramayu	Jawa Barat	-6.329	108.324	7	0
+Kab. Intan Jaya	Papua	-3.74	137.041	9	2
+Kota Jakarta	DKI Jakarta	-6.171	106.832	7	0
+Kota Jambi	Jambi	-1.593	103.616	7	0
+Kab. Jayapura	Papua	-2.532	140.461	9	0
+Kota Jayapura	Papua	-2.544	140.701	9	0
+Kab. Jayawijaya	Papua	-4.096	138.944	9	1
+Kab. Jember	Jawa Timur	-8.165	113.702	7	0
+Kab. Jembrana	Bali	-8.349	114.57	8	0
+Kab. Jeneponto	Sulawesi Selatan	-5.679	119.741	8	0
+Kab. Jepara	Jawa Tengah	-6.592	110.67	7	0
+Kab. Jombang	Jawa Timur	-7.551	112.235	7	0
+Kab. Kaimana	Papua Barat	-3.621	133.71	9	0
+Kab. Kampar	Riau	0.35	101.029	7	0
+Kab. Kapuas	Kalimantan Tengah	-2.96	114.417	7	0
+Kab. Kapuas Hulu	Kalimantan Barat	0.884	112.925	7	0
+Kab. Karanganyar	Jawa Tengah	-7.594	110.942	7	0
+Kab. Karangasem	Bali	-8.453	115.601	8	0
+Kab. Karawang	Jawa Barat	-6.318	107.29	7	0
+Kab. Karimun	Kepulauan Riau	1.027	103.391	7	0
+Kab. Karo	Sumatera Utara	3.111	98.5	7	1
+Kab. Katingan	Kalimantan Tengah	-1.91	113.394	7	0
+Kab. Kaur	Bengkulu	-4.783	103.347	7	0
+Kab. Kayong Utara	Kalimantan Barat	-1.238	109.952	7	0
+Kab. Kebumen	Jawa Tengah	-7.675	109.653	7	0
+Kab. Kediri	Jawa Timur	-7.82	112.045	7	0
+Kota Kediri	Jawa Timur	-7.827	112.012	7	0
+Kab. Keerom	Papua	-2.907	140.757	9	0
+Kab. Kendal	Jawa Tengah	-6.923	110.206	7	0
+Kota Kendari	Sulawesi Tenggara	-3.964	122.517	8	0
+Kab. Kepahiang	Bengkulu	-3.637	102.576	7	1
+Kab. Kepulauan Anambas	Kepulauan Riau	3.212	106.214	7	0
+Kab. Kepulauan Aru	Maluku	-5.763	134.234	9	0
+Kab. Kepulauan Mentawai	Sumatera Barat	-2.039	99.586	7	0
+Kab. Kepulauan Meranti	Riau	1.03	102.716	7	0
+Kab. Kepulauan Sangihe	Sulawesi Utara	3.603	125.488	8	0
+Kab. Kepulauan Selayar	Sulawesi Selatan	-6.115	120.465	8	0
+Kab. Kepulauan Siau Tagulandang Biaro	Sulawesi Utara	2.745	125.364	8	0
+Kab. Kepulauan Sula	Maluku Utara	-2.059	125.983	9	0
+Kab. Kepulauan Talaud	Sulawesi Utara	4.008	126.679	8	0
+Kab. Kepulauan Yapen	Papua	-1.88	136.246	9	0
+Kab. Kerinci	Jambi	-1.968	101.359	7	1
+Kab. Ketapang	Kalimantan Barat	-1.846	109.977	7	0
+Kab. Klaten	Jawa Tengah	-7.694	110.621	7	0
+Kab. Klungkung	Bali	-8.54	115.404	8	0
+Kab. Kolaka	Sulawesi Tenggara	-4.057	121.595	8	0
+Kab. Kolaka Timur	Sulawesi Tenggara	-4.025	121.923	8	0
+Kab. Kolaka Utara	Sulawesi Tenggara	-3.497	120.878	8	0
+Kab. Konawe	Sulawesi Tenggara	-3.858	122.05	8	0
+Kab. Konawe Kepulauan	Sulawesi Tenggara	-4.024	123.993	8	0
+Kab. Konawe Selatan	Sulawesi Tenggara	-4.349	122.199	8	0
+Kab. Konawe Utara	Sulawesi Tenggara	-3.512	122.109	8	0
+Kab. Kotabaru	Kalimantan Selatan	-3.244	116.228	8	0
+Kota Kotamobagu	Sulawesi Utara	0.735	124.317	8	0
+Kab. Kotawaringin Barat	Kalimantan Tengah	-2.671	111.641	7	0
+Kab. Kotawaringin Timur	Kalimantan Tengah	-2.547	112.966	7	0
+Kab. Kuantan Singingi	Riau	-0.519	101.538	7	0
+Kab. Kubu Raya	Kalimantan Barat	-0.122	109.407	7	0
+Kab. Kudus	Jawa Tengah	-6.8	110.837	7	0
+Kab. Kulon Progo	D.I. Yogyakarta	-7.869	110.15	7	0
+Kab. Kuningan	Jawa Barat	-6.978	108.478	7	1
+Kab. Kupang	Nusa Tenggara Timur	-10.092	123.858	8	0
+Kota Kupang	Nusa Tenggara Timur	-10.173	123.583	8	0
+Kab. Kutai Barat	Kalimantan Timur	-0.224	115.687	8	0
+Kab. Kutai Kartanegara	Kalimantan Timur	-0.414	116.991	8	0
+Kab. Kutai Timur	Kalimantan Timur	0.527	117.611	8	0
+Kab. Labuhanbatu	Sumatera Utara	2.095	99.835	7	0
+Kab. Labuhanbatu Selatan	Sumatera Utara	1.89	100.088	7	0
+Kab. Labuhanbatu Utara	Sumatera Utara	2.572	99.646	7	0
+Kab. Lahat	Sumatera Selatan	-3.789	103.543	7	0
+Kab. Lamandau	Kalimantan Tengah	-2.144	111.376	7	0
+Kab. Lamongan	Jawa Timur	-7.113	112.417	7	0
+Kab. Lampung Barat	Lampung	-5.037	104.084	7	1
+Kab. Lampung Selatan	Lampung	-5.719	105.592	7	0
+Kab. Lampung Tengah	Lampung	-4.984	105.214	7	0
+Kab. Lampung Timur	Lampung	-5.071	105.554	7	0
+Kab. Lampung Utara	Lampung	-4.82	104.882	7	0
+Kab. Landak	Kalimantan Barat	0.387	109.955	7	0
+Kab. Langkat	Sumatera Utara	3.762	98.452	7	0
+Kota Langsa	Aceh	4.468	97.973	7	0
+Kab. Lanny Jaya	Papua	-3.926	138.467	9	2
+Kab. Lebak	Banten	-6.366	106.247	7	0
+Kab. Lebong	Bengkulu	-3.121	102.201	7	0
+Kab. Lembata	Nusa Tenggara Timur	-8.369	123.419	8	1
+Kota Lhokseumawe	Aceh	5.186	97.144	7	0
+Kab. Lima Puluh Kota	Sumatera Barat	-0.151	100.666	7	0
+Kab. Lingga	Kepulauan Riau	-0.227	104.613	7	0
+Kab. Lombok Barat	Nusa Tenggara Barat	-8.672	116.135	8	0
+Kab. Lombok Tengah	Nusa Tenggara Barat	-8.708	116.274	8	0
+Kab. Lombok Timur	Nusa Tenggara Barat	-8.648	116.541	8	0
+Kab. Lombok Utara	Nusa Tenggara Barat	-8.349	116.16	8	0
+Kota Lubuklinggau	Sumatera Selatan	-3.289	102.861	7	0
+Kab. Lumajang	Jawa Timur	-8.136	113.227	7	0
+Kab. Luwu	Sulawesi Selatan	-3.391	120.369	8	0
+Kab. Luwu Timur	Sulawesi Selatan	-2.636	121.091	8	0
+Kab. Luwu Utara	Sulawesi Selatan	-2.555	120.33	8	0
+Kab. Madiun	Jawa Timur	-7.554	111.663	7	0
+Kota Madiun	Jawa Timur	-7.64	111.516	7	0
+Kab. Magelang	Jawa Tengah	-7.56	110.223	7	0
+Kota Magelang	Jawa Tengah	-7.474	110.218	7	0
+Kab. Magetan	Jawa Timur	-7.649	111.331	7	0
+Kab. Mahakam Ulu	Kalimantan Timur	0.501	115.273	8	0
+Kab. Majalengka	Jawa Barat	-6.835	108.224	7	0
+Kab. Majene	Sulawesi Barat	-3.546	118.962	8	0
+Kota Makassar	Sulawesi Selatan	-5.128	119.422	8	0
+Kab. Malaka	Nusa Tenggara Timur	-9.559	124.911	8	0
+Kab. Malang	Jawa Timur	-8.146	112.564	7	0
+Kota Malang	Jawa Timur	-7.983	112.631	7	0
+Kab. Malinau	Kalimantan Utara	3.586	116.605	8	0
+Kab. Maluku Barat Daya	Maluku	-8.173	127.791	9	0
+Kab. Maluku Tengah	Maluku	-3.305	128.961	9	0
+Kab. Maluku Tenggara	Maluku	-5.647	132.735	9	0
+Kab. Maluku Tenggara Barat	Maluku	-7.977	131.304	9	0
+Kab. Mamasa	Sulawesi Barat	-2.93	119.379	8	1
+Kab. Mamberamo Raya	Papua	-2.324	138.048	9	0
+Kab. Mamberamo Tengah	Papua	-3.662	139.064	9	1
+Kab. Mamuju	Sulawesi Barat	-2.67	118.889	8	0
+Kab. Mamuju Tengah	Sulawesi Barat	-2.093	119.49	8	0
+Kab. Mamuju Utara	Sulawesi Barat	-1.17	119.367	8	0
+Kota Manado	Sulawesi Utara	1.488	124.845	8	0
+Kab. Mandailing Natal	Sumatera Utara	0.862	99.564	7	0
+Kab. Manggarai	Nusa Tenggara Timur	-8.619	120.464	8	1
+Kab. Manggarai Barat	Nusa Tenggara Timur	-8.495	119.885	8	0
+Kab. Manggarai Timur	Nusa Tenggara Timur	-8.815	120.616	8	0
+Kab. Manokwari	Papua Barat	-0.864	134.074	9	0
+Kab. Manokwari Selatan	Papua Barat	-1.511	134.196	9	0
+Kab. Mappi	Papua	-6.53	139.323	9	0
+Kab. Maros	Sulawesi Selatan	-5.013	119.577	8	0
+Kota Mataram	Nusa Tenggara Barat	-8.577	116.105	8	0
+Kab. Maybrat	Papua Barat	-1.159	132.469	9	0
+Kota Medan	Sumatera Utara	3.578	98.689	7	0
+Kab. Melawi	Kalimantan Barat	-0.322	111.736	7	0
+Kab. Mempawah	Kalimantan Barat	0.329	109.103	7	0
+Kab. Merangin	Jambi	-2.066	102.273	7	0
+Kab. Merauke	Papua	-8.494	140.404	9	0
+Kab. Mesuji	Lampung	-3.875	105.432	7	0
+Kota Metro	Lampung	-5.113	105.308	7	0
+Kab. Mimika	Papua	-4.548	136.893	9	0
+Kab. Minahasa	Sulawesi Utara	1.297	124.915	8	1
+Kab. Minahasa Selatan	Sulawesi Utara	1.195	124.57	8	0
+Kab. Minahasa Tenggara	Sulawesi Utara	1.05	124.803	8	0
+Kab. Minahasa Utara	Sulawesi Utara	1.431	124.978	8	0
+Kab. Mojokerto	Jawa Timur	-7.516	112.562	7	0
+Kota Mojokerto	Jawa Timur	-7.459	112.433	7	0
+Kab. Morowali	Sulawesi Tengah	-2.541	121.974	8	0
+Kab. Morowali Utara	Sulawesi Tengah	-1.992	121.341	8	0
+Kab. Muara Enim	Sumatera Selatan	-3.655	103.778	7	0
+Kab. Muaro Jambi	Jambi	-1.45	103.516	7	0
+Kab. Mukomuko	Bengkulu	-2.577	101.121	7	0
+Kab. Muna	Sulawesi Tenggara	-4.835	122.731	8	0
+Kab. Muna Barat	Sulawesi Tenggara	-4.785	122.493	8	0
+Kab. Murung Raya	Kalimantan Tengah	-0.638	114.574	7	0
+Kab. Musi Banyuasin	Sumatera Selatan	-2.881	103.839	7	0
+Kab. Musi Rawas	Sumatera Selatan	-3.248	103.015	7	0
+Kab. Musi Rawas Utara	Sumatera Selatan	-2.713	102.914	7	0
+Kab. Nabire	Papua	-3.359	135.498	9	0
+Kab. Nagan Raya	Aceh	4.182	96.312	7	0
+Kab. Nagekeo	Nusa Tenggara Timur	-8.529	121.3	8	0
+Kab. Natuna	Kepulauan Riau	3.96	108.385	7	0
+Kab. Nduga	Papua	-4.606	138.385	9	0
+Kab. Ngada	Nusa Tenggara Timur	-8.79	120.974	8	1
+Kab. Nganjuk	Jawa Timur	-7.6	111.903	7	0
+Kab. Ngawi	Jawa Timur	-7.407	111.445	7	0
+Kab. Nias	Sumatera Utara	1.229	97.655	7	0
+Kab. Nias Barat	Sumatera Utara	1.003	97.497	7	0
+Kab. Nias Selatan	Sumatera Utara	0.575	97.824	7	0
+Kab. Nias Utara	Sumatera Utara	1.391	98.357	7	0
+Kab. Nunukan	Kalimantan Utara	4.141	117.65	8	0
+Kab. Ogan Ilir	Sumatera Selatan	-3.187	104.685	7	0
+Kab. Ogan Komering Ilir	Sumatera Selatan	-3.394	104.836	7	0
+Kab. Ogan Komering Ulu	Sumatera Selatan	-4.124	104.173	7	0
+Kab. Ogan Komering Ulu Selatan	Sumatera Selatan	-4.533	104.076	7	0
+Kab. Ogan Komering Ulu Timur	Sumatera Selatan	-4.313	104.35	7	0
+Kab. Pacitan	Jawa Timur	-8.19	111.104	7	0
+Kota Padang	Sumatera Barat	-0.931	100.362	7	0
+Kab. Padang Lawas	Sumatera Utara	1.063	99.734	7	0
+Kab. Padang Lawas Utara	Sumatera Utara	1.515	99.627	7	0
+Kab. Padang Pariaman	Sumatera Barat	-0.632	100.281	7	0
+Kota Padangpanjang	Sumatera Barat	-0.467	100.405	7	1
+Kota Padangsidempuan	Sumatera Utara	1.372	99.273	7	0
+Kota Pagar Alam	Sumatera Selatan	-4.022	103.254	7	1
+Kab. Pahuwato	Gorontalo	0.469	121.934	8	0
+Kab. Pakpak Bharat	Sumatera Utara	2.543	98.327	7	1
+Kota Palangkaraya	Kalimantan Tengah	-2.226	113.893	7	0
+Kota Palembang	Sumatera Selatan	-2.989	104.762	7	0
+Kota Palopo	Sulawesi Selatan	-2.99	120.194	8	0
+Kota Palu	Sulawesi Tengah	-0.896	119.855	8	0
+Kab. Pamekasan	Jawa Timur	-7.161	113.487	7	0
+Kab. Pandeglang	Banten	-6.31	106.107	7	0
+Kab. Pangandaran	Jawa Barat	-7.711	108.494	7	0
+Kab. Pangkajene Dan Kepulauan	Sulawesi Selatan	-4.829	119.546	8	0
+Kota Pangkal Pinang	Kepulauan Bangka Belitung	-2.131	106.114	7	0
+Kab. Paniai	Papua	-3.937	136.375	9	2
+Kota Parepare	Sulawesi Selatan	-4.01	119.639	8	0
+Kota Pariaman	Sumatera Barat	-0.624	100.122	7	0
+Kab. Parigi Moutong	Sulawesi Tengah	-0.803	120.181	8	0
+Kab. Pasaman	Sumatera Barat	0.142	100.169	7	0
+Kab. Pasaman Barat	Sumatera Barat	0.119	99.824	7	0
+Kab. Paser	Kalimantan Timur	-1.913	116.203	8	0
+Kab. Pasuruan	Jawa Timur	-7.597	112.784	7	0
+Kota Pasuruan	Jawa Timur	-7.643	112.91	7	0
+Kab. Pati	Jawa Tengah	-6.752	111.041	7	0
+Kota Payakumbuh	Sumatera Barat	-0.227	100.636	7	0
+Kab. Pegunungan Arfak	Papua Barat	-1.411	133.877	9	2
+Kab. Pegunungan Bintang	Papua	-4.906	140.636	9	1
+Pekajang Kab. Lingga	Kepulauan Riau	0.822	105.267	7	0
+Kab. Pekalongan	Jawa Tengah	-7.026	109.592	7	0
+Kota Pekalongan	Jawa Tengah	-6.88	109.677	7	0
+Kota Pekanbaru	Riau	0.524	101.452	7	0
+Kab. Pelalawan	Riau	0.402	101.86	7	0
+Kab. Pemalang	Jawa Tengah	-6.887	109.384	7	0
+Kota Pematangsiantar	Sumatera Utara	2.957	99.063	7	0
+Kab. Penajam Paser Utara	Kalimantan Timur	-1.288	116.739	8	0
+Kab. Penukal Abab Lematang Ilir	Sumatera Selatan	-3.275	103.825	7	0
+Kab. Pesawaran	Lampung	-5.4	105.09	7	0
+Kab. Pesisir Barat	Lampung	-5.187	103.936	7	0
+Kab. Pesisir Selatan	Sumatera Barat	-1.342	100.585	7	0
+Kab. Pidie	Aceh	5.378	95.959	7	0
+Kab. Pidie Jaya	Aceh	5.235	96.263	7	0
+Kab. Pinrang	Sulawesi Selatan	-3.804	119.656	8	0
+Kab. Polewali Mandar	Sulawesi Barat	-3.409	119.321	8	0
+Kab. Ponorogo	Jawa Timur	-7.874	111.462	7	0
+Kota Pontianak	Kalimantan Barat	0.04	109.338	7	0
+Kab. Poso	Sulawesi Tengah	-1.389	120.758	8	0
+Kota Prabumulih	Sumatera Selatan	-3.418	104.245	7	0
+Kab. Pringsewu	Lampung	-5.343	104.974	7	0
+Kab. Probolinggo	Jawa Timur	-7.761	113.418	7	0
+Kota Probolinggo	Jawa Timur	-7.745	113.22	7	0
+Kab. Pulang Pisau	Kalimantan Tengah	-2.75	114.264	7	0
+Pulau Laut Kab. Natuna	Kepulauan Riau	4.68	107.937	7	0
+Pulau Midai Kab. Natuna	Kepulauan Riau	3.01	107.788	7	0
+Kab. Pulau Morotai	Maluku Utara	2.046	128.364	9	0
+Pulau Serasan Kab. Natuna	Kepulauan Riau	2.499	109.019	7	0
+Kab. Pulau Taliabu	Maluku Utara	-1.946	124.388	9	0
+Pulau Tambelan Kab. Bintan	Kepulauan Riau	0.985	107.552	7	0
+Kab. Puncak	Papua	-4.003	137.633	9	2
+Kab. Puncak Jaya	Papua	-3.725	137.969	9	2
+Kab. Purbalingga	Jawa Tengah	-7.389	109.363	7	0
+Kab. Purwakarta	Jawa Barat	-6.555	107.443	7	0
+Kab. Purworejo	Jawa Tengah	-7.707	110.01	7	0
+Kab. Raja Ampat	Papua Barat	-0.421	130.823	9	0
+Kab. Rejang Lebong	Bengkulu	-3.48	102.529	7	1
+Kab. Rembang	Jawa Tengah	-6.708	111.351	7	0
+Kab. Rokan Hilir	Riau	2.16	100.805	7	0
+Kab. Rokan Hulu	Riau	0.894	100.31	7	0
+Kab. Rote Ndao	Nusa Tenggara Timur	-10.731	123.051	8	0
+Kota Sabang	Aceh	5.901	95.326	7	0
+Kab. Sabu Raijua	Nusa Tenggara Timur	-10.456	121.879	8	0
+Kota Salatiga	Jawa Tengah	-7.322	110.503	7	1
+Kota Samarinda	Kalimantan Timur	-0.5	117.127	8	0
+Kab. Sambas	Kalimantan Barat	1.363	109.309	7	0
+Kab. Samosir	Sumatera Utara	2.603	98.697	7	1
+Kab. Sampang	Jawa Timur	-7.187	113.256	7	0
+Kab. Sanggau	Kalimantan Barat	0.13	110.604	7	0
+Kab. Sarmi	Papua	-1.875	138.76	9	0
+Kab. Sarolangun	Jambi	-2.307	102.727	7	0
+Kota Sawahlunto	Sumatera Barat	-0.677	100.777	7	0
+Kab. Sekadau	Kalimantan Barat	0.004	110.956	7	0
+Kab. Seluma	Bengkulu	-4.072	102.588	7	0
+Kab. Semarang	Jawa Tengah	-7.145	110.412	7	0
+Kota Semarang	Jawa Tengah	-6.987	110.449	7	0
+Kab. Seram Bagian Barat	Maluku	-3.06	128.19	9	0
+Kab. Seram Bagian Timur	Maluku	-3.103	130.489	9	0
+Kab. Serang	Banten	-6.109	106.175	7	0
+Kota Serang	Banten	-6.117	106.157	7	0
+Kab. Serdang Bedagai	Sumatera Utara	3.51	99.115	7	0
+Kab. Seruyan	Kalimantan Tengah	-3.378	112.554	7	0
+Kab. Siak	Riau	0.814	102.033	7	0
+Kota Sibolga	Sumatera Utara	1.739	98.78	7	0
+Kab. Sidenreng Rappang	Sulawesi Selatan	-3.918	119.79	8	0
+Kab. Sidoarjo	Jawa Timur	-7.441	112.717	7	0
+Kab. Sigi	Sulawesi Tengah	-0.901	119.878	8	0
+Kab. Sijunjung	Sumatera Barat	-0.66	100.935	7	0
+Kab. Sikka	Nusa Tenggara Timur	-8.619	122.219	8	0
+Kab. Simalungun	Sumatera Utara	2.667	98.94	7	1
+Kab. Simeulue	Aceh	2.479	96.383	7	0
+Kota Singkawang	Kalimantan Barat	0.91	108.986	7	0
+Kab. Sinjai	Sulawesi Selatan	-5.133	120.256	8	0
+Kab. Sintang	Kalimantan Barat	-0.066	111.497	7	0
+Kab. Situbondo	Jawa Timur	-7.707	114.008	7	0
+Kab. Sleman	D.I. Yogyakarta	-7.719	110.358	7	0
+Kota Sofifi	Maluku Utara	0.44	127.344	9	0
+Kab. Solok	Sumatera Barat	-0.952	100.622	7	1
+Kota Solok	Sumatera Barat	-0.797	100.665	7	0
+Kab. Solok Selatan	Sumatera Barat	-1.549	101.254	7	1
+Kab. Soppeng	Sulawesi Selatan	-4.352	119.89	8	0
+Kab. Sorong	Papua Barat	-1.008	131.337	9	0
+Kota Sorong	Papua Barat	-0.88	131.283	9	0
+Kab. Sorong Selatan	Papua Barat	-1.438	132.014	9	0
+Kab. Sragen	Jawa Tengah	-7.422	111.02	7	0
+Kab. Subang	Jawa Barat	-6.576	107.764	7	0
+Kota Subulussalam	Aceh	2.652	98.003	7	0
+Kab. Sukabumi	Jawa Barat	-6.981	106.557	7	0
+Kota Sukabumi	Jawa Barat	-6.937	106.926	7	1
+Kab. Sukamara	Kalimantan Tengah	-2.74	111.169	7	0
+Kab. Sukoharjo	Jawa Tengah	-7.682	110.847	7	0
+Kab. Sumba Barat	Nusa Tenggara Timur	-9.631	119.415	8	0
+Kab. Sumba Barat Daya	Nusa Tenggara Timur	-9.394	119.224	8	0
+Kab. Sumba Tengah	Nusa Tenggara Timur	-9.588	119.581	8	0
+Kab. Sumba Timur	Nusa Tenggara Timur	-9.643	120.262	8	0
+Kab. Sumbawa	Nusa Tenggara Barat	-8.505	117.428	8	0
+Kab. Sumbawa Barat	Nusa Tenggara Barat	-8.75	116.854	8	0
+Kab. Sumedang	Jawa Barat	-6.856	107.921	7	0
+Kab. Sumenep	Jawa Timur	-7.01	113.86	7	0
+Kota Sungai Penuh	Jambi	-2.066	101.396	7	1
+Kab. Supiori	Papua	-0.735	135.74	9	0
+Kota Surabaya	Jawa Timur	-7.339	112.716	7	0
+Kota Surakarta	Jawa Tengah	-7.578	110.829	7	0
+Kab. Tabalong	Kalimantan Selatan	-2.173	115.441	8	0
+Kab. Tabanan	Bali	-8.542	115.13	8	0
+Kab. Takalar	Sulawesi Selatan	-5.42	119.446	8	0
+Kab. Tambrauw	Papua Barat	-0.507	132.088	9	0
+Kab. Tana Tidung	Kalimantan Utara	3.61	116.911	8	0
+Kab. Tana Toraja	Sulawesi Selatan	-3.107	119.855	8	1
+Kab. Tanah Bumbu	Kalimantan Selatan	-3.451	116.005	8	0
+Kab. Tanah Datar	Sumatera Barat	-0.464	100.595	7	0
+Kab. Tanah Laut	Kalimantan Selatan	-3.799	114.767	8	0
+Kab. Tangerang	Banten	-6.278	106.489	7	0
+Kota Tangerang	Banten	-6.166	106.64	7	0
+Kota Tangerang Selatan	Banten	-6.284	106.717	7	0
+Kab. Tanggamus	Lampung	-5.481	104.627	7	0
+Kab. Tanjung Jabung Barat	Jambi	-0.817	103.464	7	0
+Kab. Tanjung Jabung Timur	Jambi	-1.131	103.857	7	0
+Kota Tanjung Pinang	Kepulauan Riau	0.93	104.446	7	0
+Kota Tanjungbalai	Sumatera Utara	2.966	99.803	7	0
+Kab. Tapanuli Selatan	Sumatera Utara	1.608	99.276	7	0
+Kab. Tapanuli Tengah	Sumatera Utara	1.687	98.837	7	0
+Kab. Tapanuli Utara	Sumatera Utara	2.02	98.97	7	1
+Kab. Tapin	Kalimantan Selatan	-2.928	115.167	8	0
+Kota Tarakan	Kalimantan Utara	3.297	117.623	8	0
+Kab. Tasikmalaya	Jawa Barat	-7.35	108.112	7	0
+Kota Tasikmalaya	Jawa Barat	-7.326	108.226	7	0
+Kota Tebing Tinggi	Sumatera Utara	3.327	99.164	7	0
+Kab. Tebo	Jambi	-1.491	102.443	7	0
+Kab. Tegal	Jawa Tengah	-6.973	109.144	7	0
+Kota Tegal	Jawa Tengah	-6.864	109.141	7	0
+Kab. Teluk Bintuni	Papua Barat	-2.124	133.525	9	0
+Kab. Teluk Wondama	Papua Barat	-2.819	134.535	9	0
+Kab. Temanggung	Jawa Tengah	-7.32	110.179	7	1
+Kota Ternate	Maluku Utara	0.805	127.387	9	0
+Kota Tidore Kepulauan	Maluku Utara	0.663	127.446	9	0
+Kab. Timor Tengah Selatan	Nusa Tenggara Timur	-9.861	124.274	8	1
+Kab. Timor Tengah Utara	Nusa Tenggara Timur	-9.493	124.48	8	0
+Kab. Toba Samosir	Sumatera Utara	2.334	99.055	7	1
+Kab. Tojo Una-Una	Sulawesi Tengah	-0.869	121.589	8	0
+Kab. Toli-Toli	Sulawesi Tengah	1.043	120.824	8	0
+Kab. Tolikara	Papua	-3.68	138.483	9	1
+Kota Tomohon	Sulawesi Utara	1.322	124.839	8	1
+Kab. Toraja Utara	Sulawesi Selatan	-2.967	119.9	8	1
+Kab. Trenggalek	Jawa Timur	-8.048	111.713	7	0
+Kota Tual	Maluku	-5.654	132.739	9	0
+Kab. Tuban	Jawa Timur	-6.894	112.067	7	0
+Kab. Tulang Bawang	Lampung	-4.492	105.223	7	0
+Kab. Tulang Bawang Barat	Lampung	-4.501	105.092	7	0
+Kab. Tulungagung	Jawa Timur	-8.068	111.901	7	0
+Kab. Wajo	Sulawesi Selatan	-4.137	120.034	8	0
+Kab. Wakatobi	Sulawesi Tenggara	-5.322	123.538	8	0
+Kab. Waropen	Papua	-2.255	136.377	9	0
+Kab. Way Kanan	Lampung	-4.536	104.482	7	0
+Kab. Wonogiri	Jawa Tengah	-7.814	110.928	7	0
+Kab. Wonosobo	Jawa Tengah	-7.364	109.902	7	1
+Kab. Yahukimo	Papua	-4.49	139.5	9	1
+Kab. Yalimo	Papua	-3.819	139.41	9	1
+Kab. Yapen Waropen	Papua	-1.566	135.351	9	0
+Kota Yogyakarta	D.I. Yogyakarta	-7.783	110.372	7	0

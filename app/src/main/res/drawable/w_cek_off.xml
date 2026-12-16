@@ -1,0 +1,7 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="36dp" android:height="36dp" android:viewportWidth="28" android:viewportHeight="28">
+    <path android:pathData="M14,3a11,11 0,1 0,0 22a11,11 0,1 0,0 -22z" android:strokeColor="@color/cincin" android:strokeWidth="1.8" />
+    <group android:name="isi" android:pivotX="14" android:pivotY="14" android:scaleX="0" android:scaleY="0">
+        <path android:pathData="M14,2.1a11.9,11.9 0,1 0,0 23.8a11.9,11.9 0,1 0,0 -23.8z" android:fillColor="@color/utama" />
+    </group>
+    <path android:name="centang" android:pathData="M8.8,14.4l3.6,3.6l7,-7.6" android:strokeColor="@color/di_utama" android:strokeWidth="2.4" android:strokeLineCap="round" android:strokeLineJoin="round" android:trimPathEnd="0" />
+</vector>

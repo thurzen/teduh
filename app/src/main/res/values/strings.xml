@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Teduh</string>
+    <string name="widget_nama">Jadwal dan catatan solat</string>
+    <string name="widget_ket">Jadwal lima waktu. Ketuk setelah solat supaya tercatat.</string>
+</resources>

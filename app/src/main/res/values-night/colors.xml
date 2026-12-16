@@ -1,0 +1,16 @@
+<resources>
+    <color name="dasar">#0D182B</color>
+    <color name="kertas">#14233C</color>
+    <color name="lembut">#203757</color>
+    <color name="garis">#223552</color>
+    <color name="cincin">#6E8DB5</color>
+    <color name="utama">#A9CFF2</color>
+    <color name="di_utama">#12264A</color>
+    <color name="teks">#E8F1FB</color>
+    <color name="redup">#9FB4D0</color>
+    <color name="siang_atas">#9CC5EE</color>
+    <color name="siang_bawah">#C3DDF7</color>
+    <color name="malam_atas">#1A3157</color>
+    <color name="malam_bawah">#2A4C83</color>
+    <bool name="terang">false</bool>
+</resources>

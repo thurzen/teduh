@@ -1,0 +1,7 @@
+<animated-selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/cek_nanti" android:state_enabled="false" android:drawable="@drawable/w_cek_nanti" />
+    <item android:id="@+id/cek_on" android:state_checked="true" android:drawable="@drawable/w_cek_on" />
+    <item android:id="@+id/cek_off" android:drawable="@drawable/w_cek_off" />
+    <transition android:fromId="@id/cek_off" android:toId="@id/cek_on" android:drawable="@drawable/w_cek_masuk" />
+    <transition android:fromId="@id/cek_on" android:toId="@id/cek_off" android:drawable="@drawable/w_cek_keluar" />
+</animated-selector>
