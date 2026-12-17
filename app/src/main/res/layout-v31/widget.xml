@@ -14,31 +14,70 @@
         android:id="@+id/kepala"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
+        android:orientation="vertical"
         android:paddingStart="8dp"
+        android:paddingTop="2dp"
         android:paddingEnd="8dp"
         android:paddingBottom="4dp">
 
-        <TextView
-            android:id="@+id/berikut"
-            android:layout_width="0dp"
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_weight="1"
-            android:ellipsize="end"
-            android:fontFamily="sans-serif-medium"
-            android:maxLines="1"
-            android:text="Buka Teduh untuk memilih kota"
-            android:textColor="@color/teks"
-            android:textSize="14sp" />
+            android:orientation="horizontal">
 
-        <TextView
-            android:id="@+id/jumlah"
-            android:layout_width="wrap_content"
+            <TextView
+                android:id="@+id/berikut"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="sans-serif-medium"
+                android:maxLines="1"
+                android:text="Buka Teduh untuk memilih kota"
+                android:textColor="@color/teks"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/daerah"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:fontFamily="sans-serif-medium"
+                android:gravity="end"
+                android:maxLines="1"
+                android:text=""
+                android:textColor="@color/teks"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/tanggal"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
-            android:text=""
-            android:textColor="@color/redup"
-            android:textSize="13sp" />
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/masehi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:text=""
+                android:textColor="@color/redup"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/hijriah"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:gravity="end"
+                android:maxLines="1"
+                android:text=""
+                android:textColor="@color/redup"
+                android:textSize="12sp" />
+        </LinearLayout>
     </LinearLayout>
 
     <LinearLayout
@@ -56,6 +95,27 @@
             android:background="@drawable/w_biasa"
             android:button="@null"
             android:drawableBottom="@drawable/w_cek"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/teks"
+            android:textSize="12sp"
+            android:text="Subuh" />
+        <CheckBox
+            android:id="@+id/l0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:background="@drawable/w_biasa"
+            android:button="@null"
+            android:drawableBottom="@drawable/w_cek_lewat"
             android:drawablePadding="6dp"
             android:gravity="center"
             android:includeFontPadding="false"
@@ -89,6 +149,27 @@
             android:textSize="12sp"
             android:text="Dzuhur" />
         <CheckBox
+            android:id="@+id/l1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:background="@drawable/w_biasa"
+            android:button="@null"
+            android:drawableBottom="@drawable/w_cek_lewat"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/teks"
+            android:textSize="12sp"
+            android:text="Dzuhur" />
+        <CheckBox
             android:id="@+id/s2"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -96,6 +177,27 @@
             android:background="@drawable/w_biasa"
             android:button="@null"
             android:drawableBottom="@drawable/w_cek"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/teks"
+            android:textSize="12sp"
+            android:text="Ashar" />
+        <CheckBox
+            android:id="@+id/l2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:background="@drawable/w_biasa"
+            android:button="@null"
+            android:drawableBottom="@drawable/w_cek_lewat"
             android:drawablePadding="6dp"
             android:gravity="center"
             android:includeFontPadding="false"
@@ -129,6 +231,27 @@
             android:textSize="12sp"
             android:text="Maghrib" />
         <CheckBox
+            android:id="@+id/l3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:background="@drawable/w_biasa"
+            android:button="@null"
+            android:drawableBottom="@drawable/w_cek_lewat"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/teks"
+            android:textSize="12sp"
+            android:text="Maghrib" />
+        <CheckBox
             android:id="@+id/s4"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
@@ -136,6 +259,27 @@
             android:background="@drawable/w_biasa"
             android:button="@null"
             android:drawableBottom="@drawable/w_cek"
+            android:drawablePadding="6dp"
+            android:gravity="center"
+            android:includeFontPadding="false"
+            android:lineSpacingExtra="2dp"
+            android:maxLines="2"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:textColor="@color/teks"
+            android:textSize="12sp"
+            android:text="Isya" />
+        <CheckBox
+            android:id="@+id/l4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:background="@drawable/w_biasa"
+            android:button="@null"
+            android:drawableBottom="@drawable/w_cek_lewat"
             android:drawablePadding="6dp"
             android:gravity="center"
             android:includeFontPadding="false"

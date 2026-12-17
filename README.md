@@ -15,7 +15,7 @@ Aplikasi solat ringan untuk Android, dengan widget 4x2 untuk mencatat apakah kam
 ## Isinya
 
 - **Jadwal solat** untuk 517 kabupaten dan kota, dihitung di HP tanpa internet.
-- **Widget 4x2** dengan jadwal dan tombol "sudah solat" untuk kelima waktu.
+- **Widget 4x2** dengan jadwal tombol "sudah solat" untuk kelima waktu, tanggal masehi dan hijriah, serta nama daerahmu. Centang berarti sudah, silang berarti terlewat, strip berarti belum masuk waktunya. Yang terlewat tetap bisa dicentang.
 - **Notifikasi adzan.** Suaranya bisa diganti nada singkat atau senyap, dan tiap waktu bisa dimatikan sendiri.
 - **Pengingat** kalau solatnya belum dicatat 30 menit setelah adzan. Jedanya bisa diubah atau dimatikan.
 - **Al-Qur'an** 30 juz dengan latin dan terjemahan, semuanya tersimpan di HP. Cari dengan nama surah, nomor ayat (`yasin 12` atau `2:255`), atau kata dalam terjemahan.

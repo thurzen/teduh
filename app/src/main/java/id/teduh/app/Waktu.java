@@ -29,7 +29,16 @@ final class Waktu {
         }
 
         long millis(int i) {
-            return (hari * 1440 + solat[i] - tz * 60L) * 60000L;
+            return menit(solat[i]);
+        }
+
+        long menit(int m) {
+            return (hari * 1440 + m - tz * 60L) * 60000L;
+        }
+
+        /** Waktunya sudah habis: Subuh sampai terbit, yang lain sampai waktu berikutnya. */
+        boolean lewat(int i, long kini) {
+            return kini >= menit(i == 0 ? terbit : i < 4 ? solat[i + 1] : solat[0] + 1440);
         }
     }
 

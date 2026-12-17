@@ -15,7 +15,7 @@ import android.os.Build;
 /** Satu alarm berantai: hanya kejadian berikutnya yang dipasang, jadi hemat baterai. */
 final class Jadwal {
     static final String ALARM = "id.teduh.app.ALARM", CATAT = "id.teduh.app.CATAT";
-    static final int ADZAN = 0, INGAT = 1;
+    static final int ADZAN = 0, INGAT = 1, SEGAR = 2;
     private static final long TELAT = 10 * 60000L;
 
     /** Segarkan widget dan pasang alarm berikutnya. Aman dipanggil kapan saja. */
@@ -32,6 +32,11 @@ final class Jadwal {
         int jenis = 0, ke = 0, jeda = d.ingat();
         for (long h = hari - 1; h <= hari + 1; h++) {
             Waktu.Hari w = Waktu.hitung(k, h, d.subuh18());
+            // Tengah malam tanggal di widget berganti, dan saat terbit waktu Subuh habis.
+            for (int m : new int[]{0, w.terbit}) {
+                long t = w.menit(m);
+                if (t > setelah && t < pilih) { pilih = t; pilihHari = h; jenis = SEGAR; }
+            }
             for (int i = 0; i < 5; i++) {
                 long t = w.millis(i);
                 if (t > setelah && t < pilih) { pilih = t; pilihHari = h; jenis = ADZAN; ke = i; }
@@ -55,7 +60,7 @@ final class Jadwal {
         int ke = in.getIntExtra("ke", 0), jenis = in.getIntExtra("jenis", 0);
         Data d = new Data(c);
         Kota k = d.kota();
-        if (k != null && d.notif(ke) && System.currentTimeMillis() - pada < TELAT && !d.sudah(hari, ke))
+        if (jenis != SEGAR && k != null && d.notif(ke) && System.currentTimeMillis() - pada < TELAT && !d.sudah(hari, ke))
             tampilkan(c, d, k, jenis, hari, ke);
         WidgetSolat.perbarui(c);
         pasang(c, Math.max(pada, System.currentTimeMillis() - TELAT));

@@ -186,12 +186,12 @@ final class HalSolat implements Halaman {
         String hariApa = lihat == hs && hs == kalender ? "Hari ini" : Waktu.tanggal(lihat, "EEEE, d MMM");
         rekap.setText(hariApa + ", " + (n == 5 ? "lima waktu lengkap" : n == 0 ? "belum ada yang dicatat" : n + " dari 5 tercatat"));
         for (int i = 0; i < 5; i++) {
-            boolean masuk = kini >= w.millis(i), ya = d.sudah(lihat, i), ini = lihat == hs && i == aktif;
+            boolean masuk = kini >= w.millis(i), ya = d.sudah(lihat, i), lewat = masuk && w.lewat(i, kini), ini = lihat == hs && i == aktif && !lewat;
             jamBaris[i].setText(Waktu.jam(w.solat[i]));
-            String ket = ya ? "Sudah solat" : !masuk ? "" : ini ? "Sekarang, ketuk kalau sudah" : "Belum dicatat";
+            String ket = ya ? "Sudah solat" : !masuk ? "" : lewat ? "Terlewat, ketuk kalau sudah" : "Sekarang, ketuk kalau sudah";
             ketBaris[i].setText(ket);
             ketBaris[i].setVisibility(ket.isEmpty() ? View.GONE : View.VISIBLE);
-            cek[i].atur(ya, !masuk, gerak);
+            cek[i].atur(ya, !masuk, lewat, gerak);
             if (baris[i].getTag() == null || (boolean) baris[i].getTag() != ini) {
                 baris[i].setBackground(Ui.riak(a, ini ? R.color.lembut : 0, 18));
                 baris[i].setTag(ini);
